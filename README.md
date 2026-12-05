@@ -3,7 +3,7 @@
 <img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/546dacce-0e8b-4cc2-a547-238aac2a32c3" />
 
 
-🌐 Live website: https://maison.designwavee.com/
+🌐 **Live website:** [maison.designwavee.com](https://maison.designwavee.com/)
 
 Maison is an editorial fashion storefront concept for a luxury label. The experience puts a runway and seasonal lookbook first, with collection browsing and shopping interactions alongside the brand story.
 
