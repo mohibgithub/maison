@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Maison Solen · Éclat 2027</title>
+<title>Label PJ Mittal</title>
 <meta name="description" content="A runway lookbook where six looks stand in a line into the distance and every drag brings the next one to the front.">
-<meta property="og:title" content="Maison Solen · Éclat 2027">
+<meta property="og:title" content="Label PJ Mittal">
 <meta property="og:description" content="A runway lookbook where six looks stand in a line into the distance and every drag brings the next one to the front.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -47,15 +47,36 @@ img{display:block;max-width:100%;height:auto}
 .page{position:relative;z-index:1;isolation:isolate;width:100%;min-width:0;height:calc(100svh - var(--header-height,96px));min-height:520px;display:grid;grid-template-rows:1fr;background:#fff;overflow:hidden}
 header{position:sticky;top:0;z-index:850;width:100%;min-width:0;background:#fff;padding:calc(20*var(--u)) calc(46*var(--u));border-bottom:1px solid rgba(230,235,240,.72);transition:padding .3s var(--ease),box-shadow .3s var(--ease),background-color .3s}
 header.is-scrolled{padding-top:calc(10*var(--u));padding-bottom:calc(10*var(--u));box-shadow:0 8px 24px rgba(22,25,31,.08)}
-.r1{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;min-height:calc(28*var(--u));min-width:0}
+.r1{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;min-height:calc(28*var(--u));min-width:0}
 .brand{font-family:var(--display);font-weight:500;font-size:calc(16*var(--u));letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
-.tabs{display:flex;gap:clamp(14px,2.25vw,calc(36*var(--u)));font-size:clamp(10px,.85vw,13px);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
-.tabs a{transition:color .25s;white-space:nowrap}
-.tabs a:hover,.tabs .on{color:var(--ink)}
-.tabs .on{position:relative}
-.tabs .on:after{display:none}
+.tabs{justify-self:center;font-size:clamp(11px,.85vw,13px);font-weight:500;letter-spacing:.1em;text-transform:none;color:var(--ink)}
+.nav-list{display:flex;align-items:center;gap:clamp(12px,1.7vw,27px)}
+.nav-item{position:static}
+.nav-trigger,.nav-sale{display:inline-flex;align-items:center;gap:6px;min-height:32px;color:inherit;white-space:nowrap;transition:color .2s}
+.nav-trigger:hover,.nav-sale:hover,.nav-item.is-open>.nav-trigger{color:var(--ink)}
+.nav-chevron{width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .25s var(--ease)}
+.nav-item.is-open>.nav-trigger .nav-chevron{transform:rotate(225deg) translate(-1px,-1px)}
+.menu-toggle{display:none;align-items:center;justify-content:center;width:30px;height:32px}
+.menu-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.35}
+.mega-menu{position:fixed;z-index:851;top:var(--header-height,96px);left:clamp(16px,3vw,46px);right:clamp(16px,3vw,46px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:clamp(28px,4vw,64px);max-height:calc(100svh - var(--header-height,96px) - 16px);overflow:auto;padding:clamp(26px,3vw,44px);background:#fff;border:1px solid rgba(22,25,31,.08);box-shadow:0 24px 60px rgba(22,25,31,.14);visibility:hidden;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .24s var(--ease),transform .3s var(--ease),visibility .24s}
+.nav-item.is-open>.mega-menu{visibility:visible;opacity:1;pointer-events:auto;transform:translateY(0)}
+.mega-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.mega-group h3{margin:0 0 16px;font-family:var(--display);font-size:16px;font-weight:500;letter-spacing:.035em;color:var(--ink)}
+.mega-group ul{display:grid;gap:11px}
+.mega-group a{display:inline-flex;color:var(--ink);font-size:13px;font-weight:500;letter-spacing:.015em;text-transform:none;transition:color .2s,transform .2s}
+.mega-group a:hover{color:var(--ink);transform:translateX(3px)}
+.mega-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.mega-feature{position:relative;min-width:0;overflow:hidden;aspect-ratio:1.12;background:var(--rail);color:#fff}
+.mega-feature img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.mega-feature:hover img{transform:scale(1.045)}
+.mega-feature:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.54))}
+.mega-feature span{position:absolute;z-index:1;left:16px;right:12px;bottom:15px;font-family:var(--display);font-size:15px;letter-spacing:.04em}
+@media (prefers-reduced-motion:reduce){
+  .mega-menu,.mega-feature img,.nav-chevron{transition:none}
+}
 .acct{justify-self:end;display:flex;align-items:center;gap:clamp(8px,1vw,calc(16*var(--u)));font-size:calc(10.5*var(--u));letter-spacing:.12em;white-space:nowrap}
 .acct a,.acct button{display:inline-flex;align-items:center;white-space:nowrap}
+.acct .menu-toggle{display:none}
 .acct #btnSaved,.acct #btnBag{position:relative}
 .acct svg{width:calc(19*var(--u));height:calc(19*var(--u));fill:none;stroke:currentColor;stroke-width:1.5}
 .count-badge{position:absolute;top:-7px;right:-9px;min-width:16px;height:16px;padding:0 4px;display:grid;place-items:center;border-radius:99px;background:var(--ink);color:#fff;font:500 9px/1 Inter,system-ui,sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums}
@@ -110,10 +131,34 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .sec{padding:clamp(72px,7.5vw,120px) clamp(20px,4vw,56px);border-top:1px solid var(--line);background:#fff}
 .sec.tint{background:linear-gradient(180deg,#f3efeb 0%,#ffffff 100%)}
 .sec.ice{background:var(--rail)}
-.wrap{max-width:1360px;margin:0 auto}
+.wrap{max-width:1660px;margin:0 auto}
 .kicker{font-family:var(--mono-wide);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mid)}
 .sec-title{font-family:var(--display);font-weight:500;font-size:clamp(30px,4.1vw,54px);line-height:1.06;letter-spacing:.02em;color:var(--ink);text-wrap:balance;margin-top:14px}
 .sec-lead{font-size:15.5px;line-height:1.72;color:var(--mid);max-width:54ch;margin-top:20px}
+
+/* Responsive best price offers banner grid */
+.price-edit{position:relative;isolation:isolate;padding-bottom:clamp(32px,3vw,48px)}
+.price-edit-head{justify-content:center;text-align:center;margin-bottom:clamp(28px,3.5vw,40px)}
+.price-edit .sec-title,.lookbook-head .sec-title,#collections .sec-title{width:100%;font-size:clamp(40px,6vw,76px);margin-top:0;letter-spacing:.035em;text-align:center}
+.price-edit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"haldi haldi mehendi wedding" "cocktail cocktail winter winter";grid-template-rows:repeat(2,clamp(180px,34vw,620px));gap:clamp(10px,1.2vw,16px);align-items:stretch}
+.price-edit-grid a{display:block;min-width:0;min-height:0;overflow:hidden;border-radius:0}
+.price-edit-grid .offer-haldi{grid-area:haldi}
+.price-edit-grid .offer-mehendi{grid-area:mehendi}
+.price-edit-grid .offer-wedding{grid-area:wedding}
+.price-edit-grid .offer-cocktail{grid-area:cocktail}
+.price-edit-grid .offer-winter{grid-area:winter}
+.price-edit-grid img{display:block;width:100%;height:100%;border-radius:0;object-fit:contain;    transform: scale(1.050);transition:transform .6s var(--ease)}
+.price-edit-grid .offer-wedding img{object-fit:cover}
+.price-edit-grid a:hover img,.price-edit-grid a:focus-visible img{transform:scale(1.035)}
+.price-edit-grid a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.price-love{padding-bottom:clamp(72px,8vw,112px)}
+.price-love-head{justify-content:center;text-align:center;margin-bottom:clamp(28px,3.5vw,40px)}
+.price-love .sec-title{width:100%;font-size:clamp(40px,6vw,76px);margin-top:0;letter-spacing:.035em;text-align:center}
+.price-love-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;max-width:1120px;margin:0 auto;align-items:center}
+.price-love-grid a{display:block;width:100%;aspect-ratio:1;justify-self:center;overflow:hidden}
+.price-love-grid img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .45s var(--ease)}
+.price-love-grid a:hover img,.price-love-grid a:focus-visible img{transform:scale(1.035)}
+.price-love-grid a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 
 /* Scroll Reveal & Staggered Entrance Animations (compositor-only) */
 .reveal{opacity:0;transform:translate3d(0,26px,0);transition:opacity .88s var(--ease) var(--stagger,0ms),transform .96s var(--ease) var(--stagger,0ms);will-change:opacity,transform}
@@ -144,74 +189,53 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .media-frame:hover img{transform:scale(1.03)}
 .media-caption{position:absolute;left:22px;bottom:20px;right:22px;display:flex;justify-content:space-between;align-items:center;font-family:var(--mono-wide);font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.35)}
 
-/* Section 2: Lookbook Scroll Cinema & Six Silhouettes */
-.lookbook-sec{padding-bottom:clamp(68px,8.5vw,124px)}
-.lookbook-top{padding:clamp(68px,8.5vw,112px) clamp(20px,4vw,56px) clamp(28px,3.5vw,44px)}
-.lookbook-head{max-width:1360px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.lookbook-scroll-cue{font-family:var(--mono-wide);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);display:inline-flex;align-items:center;gap:10px}
-.cinema-track{position:relative;height:360vh;background:var(--ink);margin-bottom:clamp(48px,6vw,84px)}
-.cinema-sticky{position:sticky;top:0;height:100svh;min-height:540px;width:100%;overflow:hidden;background:#11141a}
-.cinema-frame{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;will-change:clip-path,transform}
-.cinema-frame video{width:100%;height:100%;object-fit:cover;display:block;will-change:transform}
-.cinema-vignette{position:absolute;inset:0;background:radial-gradient(circle at 24% 68%,rgba(16,19,24,.56) 0%,rgba(16,19,24,.22) 55%,rgba(16,19,24,.48) 100%),linear-gradient(180deg,rgba(16,19,24,.46) 0%,transparent 28%,transparent 52%,rgba(16,19,24,.82) 100%);pointer-events:none}
-.cinema-overlay{position:relative;z-index:2;height:100%;max-width:1360px;margin:0 auto;padding:clamp(24px,4vw,52px) clamp(20px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between}
-.cinema-top{display:flex;justify-content:space-between;align-items:center;gap:20px}
-.cinema-top-tag{font-family:var(--mono-wide);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(241,245,250,.78)}
-.cinema-counter{font-family:var(--display);font-weight:500;font-size:clamp(18px,1.8vw,24px);letter-spacing:.08em;color:#fff;font-variant-numeric:tabular-nums}
-.cinema-counter span{color:rgba(241,245,250,.48);font-size:.75em;margin-left:4px}
-.cinema-stages{position:relative;min-height:clamp(150px,22vw,240px);margin-top:auto;margin-bottom:clamp(24px,4vw,44px)}
-.cinema-stage{position:absolute;left:0;right:0;bottom:0;opacity:0;transform:translate3d(0,26px,0);transition:opacity .55s var(--ease),transform .65s var(--ease);pointer-events:none}
-.cinema-stage.is-past{opacity:0;transform:translate3d(0,-22px,0)}
-.cinema-stage.is-active{opacity:1;transform:translate3d(0,0,0)}
-.cinema-kicker{font-family:var(--mono-wide);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(241,245,250,.82);margin-bottom:12px}
-.cinema-title{font-family:var(--display);font-weight:500;font-size:clamp(38px,6vw,84px);line-height:.96;letter-spacing:.015em;color:#fff;max-width:12ch;text-shadow:0 8px 32px rgba(0,0,0,.28)}
-.cinema-sub{margin-top:14px;font-size:clamp(14px,1.25vw,17px);line-height:1.5;color:rgba(241,245,250,.84);letter-spacing:.01em;max-width:34ch}
-.cinema-foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
-.cinema-chapters{display:flex;align-items:center;gap:10px;flex:1;max-width:420px}
-.chap-seg{flex:1;height:22px;display:flex;align-items:center;cursor:pointer}
-.chap-seg i{display:block;width:100%;height:2px;background:rgba(255,255,255,.24);position:relative;overflow:hidden;font-style:normal}
-.chap-seg i b{display:block;height:100%;width:0%;background:#fff;transition:width .1s linear}
-.chap-seg.is-done i b{width:100%}
-.chap-seg.is-active i{height:2.5px;background:rgba(255,255,255,.35)}
-.video-controls{display:flex;align-items:center;gap:22px}
-.line-btn{font-family:var(--mono-wide);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#fff;border-bottom:1px solid rgba(255,255,255,.75);padding-bottom:6px;transition:opacity .2s;white-space:nowrap}
-.line-btn:hover{opacity:.7}
-.silhouettes-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.sil-card{position:relative;overflow:hidden;background:linear-gradient(155deg,#f7f5f0 0%,#eeeee8 100%);padding:20px 16px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;transition:transform .4s var(--ease),background-color .25s,border-color .25s;border:1px solid rgba(22,25,31,.07)}
-.sil-card:nth-child(3n+2){background:linear-gradient(155deg,#f5f0ed 0%,#eee8e4 100%)}
-.sil-card:nth-child(3n){background:linear-gradient(155deg,#f1f3ed 0%,#e9ede6 100%)}
-.sil-card:hover{transform:translate3d(0,-6px,0);background:#fff;border-color:rgba(22,25,31,.18)}
-.sil-svg{position:relative;width:100%;height:220px;margin-bottom:16px}
-.sil-svg svg{width:100%;height:100%;display:block}
-.sil-svg img{width:100%;height:100%;object-fit:contain;display:block}
-.sil-num{font-family:var(--display);font-weight:500;font-size:18px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
-.sil-name{font-family:var(--mono-wide);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--mid);margin-top:6px;line-height:1.5}
+/* Section 2: Lookbook & Size Guide */
+.lookbook-sec{padding-bottom:0}
+.size-section{padding-top:clamp(72px,7.5vw,120px);padding-bottom:clamp(72px,7.5vw,120px)}
+.size-head{justify-content:center;text-align:center;margin-bottom:clamp(28px,3.5vw,40px)}
+.size-head .sec-title{width:100%;margin-top:0;font-size:clamp(40px,6vw,76px);letter-spacing:.035em;text-align:center}
+.size-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.4vw,20px);align-items:center}
+.size-card{min-width:0;overflow:hidden}
+.size-card img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
 
 /* Section 3: Collections & Clothing Grid */
 .col-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:40px}
+.wardrobe-head{align-items:center;justify-content:center;text-align:center;margin-bottom:clamp(28px,3.5vw,40px)}
+.wardrobe-head .sec-title{width:100%;margin-top:0;font-size:clamp(40px,6vw,76px);letter-spacing:.035em;text-align:center}
+.filter-wrap{max-width:100%}
+.wardrobe-head .filter-bar{justify-content:center;max-width:100%}
+.filter-hint{display:none}
+.wardrobe-section{border-top:0}
+#collections .col-head{justify-content:center;text-align:center;margin-bottom:clamp(28px,3.5vw,40px)}
+#collections .filter-bar{justify-content:center;margin:0 auto}
 .filter-bar{display:flex;align-items:center;gap:28px;border-bottom:1px solid var(--line);padding-bottom:10px}
-.filter-btn{font-family:var(--mono-wide);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);padding:6px 0;position:relative;transition:color .2s;white-space:nowrap}
+.filter-btn{display:inline-flex;align-items:baseline;gap:5px;font-family:var(--mono-wide);font-size:clamp(10px,.82vw,13px);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);padding:6px 0;position:relative;transition:color .2s;white-space:nowrap}
+.filter-count{    font-size: 0.58em;
+    font-weight: 600;
+    letter-spacing: .06em;
+    opacity: .78;
+    position: relative;
+    top: -4px;}
 .filter-btn:hover,.filter-btn[aria-pressed="true"]{color:var(--ink)}
 .filter-btn[aria-pressed="true"]:after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:1.5px;background:var(--ink)}
-.shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:transparent;border:0;counter-reset:wardrobe}
+.wardrobe-more{display:flex;justify-content:center;margin-top:clamp(28px,4vw,48px)}
+.wardrobe-more a{display:inline-flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--ink);font-family:var(--mono-wide);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);transition:gap .2s var(--ease),opacity .2s}
+.wardrobe-more a:hover{gap:18px;opacity:.72}
+.wardrobe-more svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5}
+.shop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;background:transparent;border:0;counter-reset:wardrobe}
 .shop-card{position:relative;overflow:hidden;background:#fff;padding:20px 20px 18px;display:flex;flex-direction:column;min-height:0;border:1px solid rgba(22,25,31,.1);counter-increment:wardrobe;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .25s}
 .shop-card.tint{background:#faf9f6}
 .shop-card:hover{transform:translate3d(0,-5px,0);border-color:rgba(22,25,31,.22);box-shadow:0 18px 36px rgba(22,25,31,.09)}
-.shop-card .fav{left:24px;top:24px;width:22px;height:22px}
+.shop-card .fav{left:30px;top:30px;width:22px;height:22px}
 .shop-card-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono-wide);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#697166;margin:0 0 14px;padding-left:34px}
 .shop-card-top:before{content:counter(wardrobe,decimal-leading-zero) " /";color:#9a8175}
-.shop-shot{position:relative;isolation:isolate;overflow:hidden;flex:1;height:clamp(220px,24vw,300px);display:flex;align-items:center;justify-content:center;padding:12px 0;background:radial-gradient(ellipse at 50% 45%,#fff 0%,#f6f2ec 74%);transition:background-color .35s var(--ease)}
-.shop-shot:before{content:"";position:absolute;z-index:-1;width:72%;aspect-ratio:1;border:1px solid rgba(116,103,84,.13);border-radius:50%;transition:transform .65s var(--ease),border-color .35s}
-.shop-card:nth-child(4n+2) .shop-shot{background:radial-gradient(ellipse at 50% 45%,#fff 0%,#f0f2ec 74%)}
-.shop-card:nth-child(4n+3) .shop-shot{background:radial-gradient(ellipse at 50% 45%,#fff 0%,#f3edeb 74%)}
-.shop-card:nth-child(4n) .shop-shot{background:radial-gradient(ellipse at 50% 45%,#fff 0%,#eef0f1 74%)}
-.shop-card:hover .shop-shot:before{transform:scale(1.08);border-color:rgba(116,103,84,.28)}
+.shop-shot{position:relative;overflow:hidden;flex:none;height:clamp(300px,30vw,420px);display:flex;align-items:center;justify-content:center;padding:12px 0;background:#f7f5f2;transition:background-color .35s var(--ease)}
 .shop-card:hover .shop-shot img{transform:scale(1.045)}
-.shop-shot svg{width:100%;height:100%;max-height:190px}
-.shop-shot img{position:relative;width:100%;height:100%;max-height:250px;object-fit:contain;display:block;transition:transform .65s var(--ease)}
-.shop-meta{display:grid;grid-template-columns:1fr auto;align-items:end;margin-top:16px;padding-top:15px;border-top:1px solid rgba(22,25,31,.11)}
+.shop-shot svg{width:100%;height:100%;max-height:340px}
+.shop-shot img{position:relative;width:auto;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;display:block;transition:transform .65s var(--ease)}
+.shop-meta{display:grid;grid-template-columns:1fr auto;align-items:end;margin-top:12px;padding-top:12px;border-top:1px solid rgba(22,25,31,.11)}
 .shop-meta h3{font-family:var(--display);font-weight:500;font-size:15px;letter-spacing:.035em;line-height:1.3}
-.shop-meta span{display:block;grid-column:1;margin-top:7px;font-size:14px;color:#737b86;font-variant-numeric:tabular-nums}
+.shop-meta span{display:block;grid-column:1;margin-top:4px;font-size:13px;color:#737b86;font-variant-numeric:tabular-nums}
 .shop-add{grid-column:2;grid-row:1/3;width:32px;height:32px;position:relative;transition:transform .25s var(--ease)}
 .shop-add:before,.shop-add:after{content:"";position:absolute;left:50%;top:50%;width:15px;height:1.5px;margin:-.75px 0 0 -7.5px;background:var(--ink)}
 .shop-add:after{transform:rotate(90deg)}
@@ -277,7 +301,7 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
 .ft-hours{display:flex;flex-wrap:wrap;gap:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
 .ft-hour-item span{display:block;font-family:var(--mono-wide);font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;color:#a4adb8}
 .ft-hour-item b{display:block;font-weight:400;font-size:13px;color:#f1f5fa;margin-top:5px;font-variant-numeric:tabular-nums}
-.ft-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,2.5vw,36px)}
+.ft-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.5vw,36px)}
 .ft-col{border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
 .ft-col h4{font-family:var(--mono-wide);font-weight:400;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#a4adb8;margin-bottom:18px}
 .ft-col ul{display:flex;flex-direction:column;gap:12px}
@@ -335,25 +359,51 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
   header{padding-right:24px;padding-left:24px}
   .r1{grid-template-columns:minmax(0,1fr) auto}
   .tabs{display:none}
-  .acct #btnLogin,.acct #btnCartText{display:none}
+  .acct .menu-toggle{display:inline-flex}
+  .acct #btnLogin{display:none}
+}
+@media (max-width:1100px){
+  .tabs.mobile-open{position:fixed;z-index:851;top:var(--header-height,96px);left:0;right:0;display:block;width:auto;justify-self:stretch;max-height:calc(100svh - var(--header-height,96px));overflow-y:auto;padding:8px 20px 24px;background:#fff;box-shadow:0 18px 34px rgba(22,25,31,.12)}
+  .nav-list{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .nav-item{border-bottom:1px solid var(--line)}
+  .nav-trigger,.nav-sale{width:100%;min-height:50px;justify-content:space-between;font-size:13px;font-weight:500;color:var(--ink)}
+  .nav-sale{display:flex}
+  .mega-menu{position:static;display:none;max-height:none;overflow:visible;padding:0 0 18px;background:transparent;border:0;box-shadow:none;visibility:visible;opacity:1;pointer-events:auto;transform:none}
+  .nav-item.is-open>.mega-menu{display:block}
+  .mega-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+  .mega-group h3{margin-bottom:10px;font-size:15px}
+  .mega-group ul{gap:9px}
+  .mega-group a{font-size:13px}
+  .mega-feature-grid{gap:8px;margin-top:18px}
+  .mega-feature{aspect-ratio:1.35}
+  .mega-feature span{left:10px;bottom:10px;font-size:12px}
 }
 @media (max-width:1024px){
   .maison-grid,.salon-panel,.ft-main{grid-template-columns:1fr}
   .salon-info{border-right:0;border-bottom:1px solid var(--line)}
   .media-frame{min-height:420px}
-  .silhouettes-grid{grid-template-columns:repeat(3,1fr)}
   .shop-grid{grid-template-columns:repeat(2,1fr)}
   .duo-grid{grid-template-columns:1fr}
   .ft-cols{grid-template-columns:repeat(2,1fr)}
+  .price-edit-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"haldi haldi" "mehendi wedding" "cocktail winter";grid-template-rows:auto;gap:12px}
+  .price-edit-grid a{aspect-ratio:4/3}
+  .price-edit-grid .offer-mehendi,.price-edit-grid .offer-wedding{aspect-ratio:2/3}
 }
 @media (max-width:820px){
+  .sec-title,
+  .price-edit .sec-title,
+  #collections .sec-title,
+  .price-love .sec-title,
+  .category-head .sec-title,
+  .size-head .sec-title{font-size:clamp(32px,8vw,48px)}
   :root{--u:1px}
   header{padding:14px 16px 12px}
   .r1{grid-template-columns:1fr auto}
   .tabs,.r2{display:none}
   .acct{gap:10px}
+  .acct .menu-toggle{display:inline-flex}
   header.is-scrolled{padding:10px 16px 8px}
-  .acct #btnLogin,.acct #btnCartText{display:none}
+  .acct #btnLogin{display:none}
   .offer-strip{width:auto;margin:12px -16px -12px;height:32px;max-width:100vw}
   .offer-set{font-size:7px}
   .offer-set span{padding-right:18px}
@@ -377,19 +427,28 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
   .add{width:22px;height:22px}
   .add:before,.add:after{width:11px;margin-left:-5.5px}
   .media-frame{min-height:clamp(260px,50vw,380px)}
+  .price-edit-grid{gap:12px}
+  .price-love-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+  .price-love-grid a:last-child{grid-column:1/-1}
   .media-caption{left:14px;right:14px;bottom:14px;flex-wrap:wrap;gap:6px;font-size:8.5px}
   .maison-metrics,.city-detail,.ft-visuals{grid-template-columns:1fr;gap:18px}
-  .cinema-track{height:280vh}
-  .cinema-title{font-size:clamp(30px,8vw,46px)}
-  .cinema-foot{gap:14px}
-  .video-controls{gap:14px}
   .salon-hero{aspect-ratio:4/3}
-  .silhouettes-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-  .sil-svg{height:170px}
+  .wardrobe-head{align-items:center}
+  .filter-wrap{width:100%;position:relative}
+  .wardrobe-head .filter-bar{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;padding:0 12px 10px;overscroll-behavior-x:contain}
+  .wardrobe-head .filter-bar::-webkit-scrollbar{display:none}
+  .wardrobe-head .filter-bar:after{content:"";position:sticky;right:-12px;flex:0 0 16px;height:24px;margin-left:-16px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff);pointer-events:none}
+  .filter-btn{font-size:clamp(10px,2.7vw,12px);letter-spacing:.1em;scroll-snap-align:start}
+  .filter-hint{display:block;margin-top:8px;text-align:right;font-size:9px;letter-spacing:.04em;color:var(--mid)}
+  .wardrobe-more{margin-top:24px}
+  .size-section{padding:48px 16px}
+  .size-grid{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .size-grid::-webkit-scrollbar{display:none}
+  .size-card{flex:0 0 clamp(120px,30vw,180px)}
   .filter-bar{gap:14px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;max-width:100%;padding-bottom:8px}
   .filter-bar::-webkit-scrollbar{display:none}
-  .filter-btn{font-size:9.5px;letter-spacing:.12em}
-  .shop-grid{grid-template-columns:1fr}
+  .filter-btn{font-size:clamp(10px,2.7vw,12px);letter-spacing:.1em}
+  .shop-grid{grid-template-columns:minmax(0,1fr)}
   .city-tabs{gap:20px;overflow-x:auto;scrollbar-width:none}
   .city-tabs::-webkit-scrollbar{display:none}
   .city-tab{font-size:18px}
@@ -398,10 +457,13 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
 }
 @media (max-width:480px){
   .sec{padding:48px 16px}
-  .lookbook-top{padding:48px 16px 20px}
-  .cinema-overlay{padding:20px 16px}
-  .cinema-title{font-size:28px}
-  .sil-svg{height:150px}
+  .price-edit{padding-bottom:24px}
+  .price-edit-grid{grid-template-columns:1fr;grid-template-areas:"haldi" "mehendi" "wedding" "cocktail" "winter";grid-template-rows:auto;gap:12px}
+  .price-edit-grid a,.price-edit-grid .offer-mehendi,.price-edit-grid .offer-wedding{aspect-ratio:auto}
+  .price-edit-grid img{height:auto;object-fit:contain;    transform: scale(1.050);}
+  .price-love{padding-bottom:48px}
+  .price-love-grid{grid-template-columns:1fr}
+  .price-love-grid a:last-child{grid-column:auto}
   .ft-cols{grid-template-columns:1fr;gap:24px}
   .ft-statement{font-size:20px}
   .ft-monument{flex-direction:column;align-items:flex-start;gap:16px}
@@ -415,22 +477,180 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
 <!-- ================= HERO & HEADER (EXACT LAYOUT) ================= -->
 <header>
     <div class="r1">
-      <a class="brand" href="#runway" aria-label="Logo">Logo</a>
-      <nav class="tabs wide" aria-label="Sections">
-        <a class="on" href="#runway" aria-current="page">Runway</a>
-        <a href="#the-maison">The Maison</a>
-        <a href="#lookbook">Lookbook</a>
-        <a href="#collections">Shop</a>
+      <a class="brand" href="#runway" aria-label="Label PJ Mittal home">Label PJ Mittal</a>
+      <nav class="tabs wide" id="mainNav" aria-label="Shop categories">
+        <ul class="nav-list">
+          <li class="nav-item" data-menu-item>
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-women">
+              <span>Women</span><span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-women" aria-label="Women menu">
+              <div class="mega-columns">
+                <section class="mega-group">
+                  <h3>Festive</h3>
+                  <ul>
+                    <li><a href="#collections">Sarees</a></li>
+                    <li><a href="#collections">Kurtas &amp; Sets</a></li>
+                    <li><a href="#collections">Kaftans</a></li>
+                    <li><a href="#collections">Fusion Sets</a></li>
+                    <li><a href="#collections">Lehengas</a></li>
+                  </ul>
+                </section>
+                <section class="mega-group">
+                  <h3>Pret</h3>
+                  <ul>
+                    <li><a href="#collections">Dresses</a></li>
+                    <li><a href="#collections">Co-ord Sets</a></li>
+                    <li><a href="#collections">Kaftans</a></li>
+                  </ul>
+                </section>
+                <section class="mega-group">
+                  <h3>Exclusive Styles</h3>
+                  <ul>
+                    <li><a href="#collections">New In</a></li>
+                    <li><a href="#collections">Ready to Ship</a></li>
+                    <li><a href="#collections">Celebrity Spotlight</a></li>
+                  </ul>
+                </section>
+              </div>
+              <div class="mega-feature-grid">
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/looks/look2.webp" alt="" loading="lazy" decoding="async">
+                  <span>Festive Dressing</span>
+                </a>
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/looks/look4.webp" alt="" loading="lazy" decoding="async">
+                  <span>The New Edit</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item" data-menu-item>
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-men">
+              <span>Men</span><span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-men" aria-label="Men menu">
+              <div class="mega-columns">
+                <section class="mega-group">
+                  <h3>Festive</h3>
+                  <ul>
+                    <li><a href="#collections">Kurtas</a></li>
+                    <li><a href="#collections">Bandi Sets</a></li>
+                    <li><a href="#collections">Shirts</a></li>
+                  </ul>
+                </section>
+                <section class="mega-group">
+                  <h3>Groom</h3>
+                  <ul>
+                    <li><a href="#collections">Sherwani Sets</a></li>
+                    <li><a href="#collections">Raja Koti Sets</a></li>
+                  </ul>
+                </section>
+                <section class="mega-group">
+                  <h3>New In</h3>
+                  <ul>
+                    <li><a href="#collections">Ready to Ship</a></li>
+                    <li><a href="#collections">Celebrity Spotlight</a></li>
+                  </ul>
+                </section>
+              </div>
+              <div class="mega-feature-grid">
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/looks/look1.webp" alt="" loading="lazy" decoding="async">
+                  <span>Festive Looks</span>
+                </a>
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/looks/look5.webp" alt="" loading="lazy" decoding="async">
+                  <span>New Season</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item" data-menu-item>
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-bridal">
+              <span>Bridal</span><span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-bridal" aria-label="Bridal menu">
+              <div class="mega-columns">
+                <section class="mega-group">
+                  <h3>Bridal</h3>
+                  <ul>
+                    <li><a href="#collections">Lehengas</a></li>
+                    <li><a href="#collections">Sarees</a></li>
+                    <li><a href="#collections">Kurta Sets</a></li>
+                    <li><a href="#collections">Fusion Sets</a></li>
+                    <li><a href="#collections">Gowns</a></li>
+                  </ul>
+                </section>
+                <section class="mega-group">
+                  <h3>Groom</h3>
+                  <ul>
+                    <li><a href="#collections">Sherwani Sets</a></li>
+                    <li><a href="#collections">Raja Koti Sets</a></li>
+                  </ul>
+                </section>
+                <section class="mega-group">
+                  <h3>In Focus</h3>
+                  <ul>
+                    <li><a href="#collections">Celebrity Spotlight</a></li>
+                    <li><a href="#collections">The Bridal Edit</a></li>
+                  </ul>
+                </section>
+              </div>
+              <div class="mega-feature-grid">
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/looks/look3.webp" alt="" loading="lazy" decoding="async">
+                  <span>Bridal Couture</span>
+                </a>
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/looks/look6.webp" alt="" loading="lazy" decoding="async">
+                  <span>Wedding Edit</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item" data-menu-item>
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-jewellery">
+              <span>Jewellery</span><span class="nav-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-jewellery" aria-label="Jewellery menu">
+              <div class="mega-columns">
+                <section class="mega-group">
+                  <h3>Fine Jewellery</h3>
+                  <ul>
+                    <li><a href="#collections">Cuffs</a></li>
+                    <li><a href="#collections">Earrings</a></li>
+                    <li><a href="#collections">Neckpieces</a></li>
+                    <li><a href="#collections">Rings</a></li>
+                  </ul>
+                </section>
+              </div>
+              <div class="mega-feature-grid">
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/items/pearl_clutch.webp" alt="" loading="lazy" decoding="async">
+                  <span>The Detail Edit</span>
+                </a>
+                <a class="mega-feature" href="#collections">
+                  <img src="/hero/items/gold_belt.webp" alt="" loading="lazy" decoding="async">
+                  <span>Evening Accents</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li><a class="nav-sale" href="#price-edit">Sale</a></li>
+        </ul>
       </nav>
       <div class="acct wide">
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+        </button>
         <button type="button" id="btnLogin">Login</button>
         <button type="button" id="btnSearch" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
         <button type="button" id="btnSaved" aria-label="Saved, 0 items"><svg viewBox="0 0 24 24"><path d="M12 20S3.5 15 3.5 9A4.6 4.6 0 0 1 12 6.6 4.6 4.6 0 0 1 20.500 9C20.500 15 12 20 12 20Z"/></svg><span class="count-badge" id="savedBadge" aria-hidden="true" hidden>0</span></button>
         <button type="button" id="btnBag" aria-label="Bag, 0 items"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg><span class="count-badge" id="cartBadge" aria-hidden="true" hidden>0</span></button>
-        <button type="button" id="btnCartText">Cart (<span id="cart">0</span>)</button>
       </div>
     </div>
-    <div class="offer-strip" aria-label="Maison Solen services">
+    <div class="offer-strip" aria-label="Label PJ Mittal services">
       <div class="offer-track">
         <div class="offer-set">
           <span>Private styling appointments</span>
@@ -448,8 +668,8 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
     <section class="stage" id="stage" aria-label="Runway looks. Drag, swipe or use the arrow keys to change look." tabindex="0">
       <div class="line" id="line"></div>
       <div class="intro">
-        <h2>Éclat 2027</h2>
-        <p>A study in softness and strength. The new season collection from Maison Solen blends delicate textures and modern silhouettes, crafted for a more beautiful tomorrow.</p>
+        <h2>Label PJ Mittal</h2>
+        <p>A study in softness and strength. The new season collection from Label PJ Mittal blends delicate textures and modern silhouettes, crafted for a more beautiful tomorrow.</p>
       </div>
       <div class="tag">
         <div class="look" aria-live="polite"><span>Look</span><span class="win"><span class="roll" id="roll"></span></span></div>
@@ -461,270 +681,113 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
   </main>
 </div>
 
-<!-- ================= SECTION 1: THE MAISON & OUR WORLD ================= -->
-<section class="sec" id="the-maison" data-stagger-group>
-  <div class="wrap maison-grid" id="our-world">
-    <div class="maison-copy">
-      <div>
-        <div class="kicker reveal">01 &middot; The Maison &amp; Our World</div>
-        <h2 class="sec-title reveal">Softness shaped by architecture and quiet restraint.</h2>
-        <p class="sec-lead reveal">Founded between Paris and Milan, Maison Solen treats cloth as spatial volume. Each silhouette balances fluid bias-cut satin, hand-pleated organza, and sculpted tailoring built to move effortlessly through daylight.</p>
-        <div class="chapter-tabs reveal" role="tablist" aria-label="Maison chapters">
-          <button type="button" class="chapter-btn" role="tab" aria-selected="true" data-ch="0">01. The Atelier</button>
-          <button type="button" class="chapter-btn" role="tab" aria-selected="false" data-ch="1">02. Materiality</button>
-          <button type="button" class="chapter-btn" role="tab" aria-selected="false" data-ch="2">03. Our World</button>
-        </div>
-        <div class="chapter-panel reveal" id="chapterPanel">
-          <h3>Draped on the Form</h3>
-          <p>Every garment begins in natural morning light on linen forms. Patterns are sculpted without rigid interlining so featherlight silk and brushed double-face wool hold structure through seam tension alone.</p>
-        </div>
-      </div>
-      <div class="maison-metrics">
-        <div class="reveal">
-          <div class="metric-val">Paris &amp; Milan</div>
-          <div class="metric-lbl">Design &amp; Couture Ateliers</div>
-        </div>
-        <div class="reveal">
-          <div class="metric-val">320 hrs</div>
-          <div class="metric-lbl">Hand-Pleating Per Gown</div>
-        </div>
-        <div class="reveal">
-          <div class="metric-val">100%</div>
-          <div class="metric-lbl">Traceable Silk &amp; Wool</div>
-        </div>
-      </div>
+<!-- ================= SECTION 1: PRICES YOU'LL LOVE ================= -->
+<section class="sec price-love" id="price-love" aria-label="Prices you'll love">
+  <div class="wrap" data-stagger-group>
+    <div class="col-head price-love-head">
+      <h2 class="sec-title reveal">PRICES YOU&rsquo;LL LOVE</h2>
     </div>
-    <div class="media-frame reveal reveal-media">
-      <img src="/src/assets/images/atelier_craft_portrait_1795441932312.jpg" alt="Maison Solen couture atelier with pleated champagne silk on linen dress form" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-      <div class="media-caption">
-        <span>Rue Saint-Honor&eacute; Atelier</span>
-        <span>Éclat 2027 Fitting</span>
-      </div>
+    <div class="price-love-grid">
+      <a href="index.html" aria-label="Shop under 699">
+        <img src="/src/assets/images/under-799-feature.png" alt="UNDER 699" loading="lazy" decoding="async">
+      </a>
+      <a href="index.html" aria-label="Shop under 799">
+        <img src="/src/assets/images/under-799-feature.png" alt="UNDER 799" loading="lazy" decoding="async">
+      </a>
+      <a href="index.html" aria-label="Shop under 999">
+        <img src="/src/assets/images/under-799-feature.png" alt="UNDER 999" loading="lazy" decoding="async">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTION 2: BEST PRICE OFFERS ================= -->
+<section class="sec price-edit" id="price-edit" aria-label="Best price offers">
+  <div class="wrap" data-stagger-group>
+    <div class="col-head price-edit-head">
+      <h2 class="sec-title reveal">BEST PRICE OFFERS</h2>
+    </div>
+    <div class="price-edit-grid">
+      <a class="offer-haldi" href="index.html" aria-label="Shop Haldi Looks offers">
+        <img src="/src/assets/images/best-price-offers/haldi-looks.png" alt="Haldi Looks, up to 70% off" loading="lazy" decoding="async">
+      </a>
+      <a class="offer-mehendi" href="index.html" aria-label="Shop Mehendi Glam offers">
+        <img src="/src/assets/images/best-price-offers/mehendi-glam.png" alt="Mehendi Glam, up to 50% off" loading="lazy" decoding="async">
+      </a>
+      <a class="offer-wedding" href="index.html" aria-label="Shop Wedding Styles offers">
+        <img src="/src/assets/images/best-price-offers/best-price-offers.png" alt="Wedding Styles, minimum 50% off" loading="lazy" decoding="async">
+      </a>
+      <a class="offer-cocktail" href="index.html" aria-label="Shop Cocktail Sarees offers">
+        <img src="/src/assets/images/best-price-offers/golden-cocktail-sarees.png" alt="Cocktail Sarees, starting at 1499 rupees" loading="lazy" decoding="async">
+      </a>
+      <a class="offer-winter" href="index.html" aria-label="Shop Winter Wonders offers">
+        <img src="/src/assets/images/best-price-offers/winter-wonders.png" alt="Winter Wonders, up to 60% off" loading="lazy" decoding="async">
+      </a>
     </div>
   </div>
 </section>
 
 <!-- ================= SECTION 2: LOOKBOOK SCROLL CINEMA & SIX SILHOUETTES ================= -->
 <section class="tint lookbook-sec" id="lookbook" data-stagger-group>
-  <div class="lookbook-top">
-    <div class="lookbook-head">
-      <div>
-        <div class="kicker reveal">02 &middot; Atelier Cinema</div>
-        <h2 class="sec-title reveal">Lookbook: Looks 15 to 20</h2>
-      </div>
-      <div class="lookbook-scroll-cue reveal">Scroll through film &darr;</div>
-    </div>
-  </div>
-
-  <div class="cinema-track" id="lookbookCinema">
-    <div class="cinema-sticky">
-      <div class="cinema-frame" id="campaignPlate">
-        <video id="lookbookVideo" muted loop playsinline preload="none" poster="/src/assets/images/couture_film_poster.jpg" aria-label="Maison Solen couture atelier dressmaking film">
-          <source src="/src/assets/videos/clean_Designer_making_couture_dress_2ec46144_1080p.mp4" type="video/mp4">
-        </video>
-        <div class="cinema-vignette"></div>
-      </div>
-
-      <div class="cinema-overlay">
-        <div class="cinema-top">
-          <div class="cinema-top-tag">Éclat 2027 &middot; Paris Atelier</div>
-          <div class="cinema-counter" id="cinemaCounter">01<span>/ 05</span></div>
-        </div>
-
-        <div class="cinema-stages" id="cinemaStages" aria-live="polite">
-          <div class="cinema-stage is-active" data-stage="0">
-            <div class="cinema-kicker">01 &middot; Silhouette</div>
-            <h3 class="cinema-title">The First Line</h3>
-            <p class="cinema-sub">Graphite proportion on raw paper.</p>
-          </div>
-          <div class="cinema-stage" data-stage="1">
-            <div class="cinema-kicker">02 &middot; Pattern</div>
-            <h3 class="cinema-title">Emerald Silk Cut</h3>
-            <p class="cinema-sub">Chalk and brass rule on grain.</p>
-          </div>
-          <div class="cinema-stage" data-stage="2">
-            <div class="cinema-kicker">03 &middot; Construction</div>
-            <h3 class="cinema-title">Lace &amp; Gold Seam</h3>
-            <p class="cinema-sub">Filigree stitched into satin.</p>
-          </div>
-          <div class="cinema-stage" data-stage="3">
-            <div class="cinema-kicker">04 &middot; Embellishment</div>
-            <h3 class="cinema-title">Hand Beaded Form</h3>
-            <p class="cinema-sub">Pinned directly onto the bodice.</p>
-          </div>
-          <div class="cinema-stage" data-stage="4">
-            <div class="cinema-kicker">05 &middot; Finale</div>
-            <h3 class="cinema-title">Into the Light</h3>
-            <p class="cinema-sub">Finished gown in the Paris salon.</p>
-          </div>
-        </div>
-
-        <div class="cinema-foot">
-          <div class="cinema-chapters" id="cinemaChapters" role="tablist" aria-label="Film chapters">
-            <button type="button" class="chap-seg is-active" data-jump="0.05" aria-label="Chapter 1: The First Line"><i><b></b></i></button>
-            <button type="button" class="chap-seg" data-jump="0.25" aria-label="Chapter 2: Emerald Silk Cut"><i><b></b></i></button>
-            <button type="button" class="chap-seg" data-jump="0.45" aria-label="Chapter 3: Lace and Gold Seam"><i><b></b></i></button>
-            <button type="button" class="chap-seg" data-jump="0.65" aria-label="Chapter 4: Hand Beaded Form"><i><b></b></i></button>
-            <button type="button" class="chap-seg" data-jump="0.86" aria-label="Chapter 5: Into the Light"><i><b></b></i></button>
-          </div>
-          <div class="video-controls">
-            <button type="button" class="line-btn" id="videoToggle">Auto Play</button>
-            <a class="line-btn" href="#runway">Explore Runway Line &uarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap">
-    <div class="silhouettes-grid" id="silhouettesGrid"></div>
-  </div>
-</section>
-
-<!-- ================= SECTION 3: COLLECTIONS & CLOTHING SHOP ================= -->
-<section class="sec" id="collections" data-stagger-group>
-  <div class="wrap">
-    <div class="col-head">
-      <div>
-        <div class="kicker reveal">03 &middot; Collections &amp; Clothing</div>
+  <section class="sec wardrobe-section" id="collections" data-stagger-group>
+    <div class="wrap">
+      <div class="col-head wardrobe-head">
         <h2 class="sec-title reveal">Runway Wardrobe</h2>
+        <div class="filter-wrap reveal">
+          <div class="filter-bar" role="group" aria-label="Collection filter">
+            <button type="button" class="filter-btn" aria-pressed="true" data-cat="all"><span>All Pieces</span><span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" aria-pressed="false" data-cat="look-0"><span>Suits</span><span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" aria-pressed="false" data-cat="look-1"><span>Kurtas</span><span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" aria-pressed="false" data-cat="look-2"><span>Sarees</span><span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" aria-pressed="false" data-cat="look-3"><span>Dresses</span><span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" aria-pressed="false" data-cat="look-4"><span>Loungewear</span><span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" aria-pressed="false" data-cat="look-5"><span>Plus Sizes</span><span class="filter-count"></span></button>
+          </div>
+          <p class="filter-hint">Swipe to explore <span aria-hidden="true">&rarr;</span></p>
+        </div>
       </div>
-      <div class="filter-bar reveal" role="group" aria-label="Collection filter">
-        <button type="button" class="filter-btn" aria-pressed="true" data-cat="all">All Pieces (12)</button>
-        <button type="button" class="filter-btn" aria-pressed="false" data-cat="clothing">Clothing (10)</button>
-        <button type="button" class="filter-btn" aria-pressed="false" data-cat="accessories">Accessories (2)</button>
+      <div class="shop-grid" id="shopGrid"></div>
+      <div class="wardrobe-more">
+        <a id="seeMoreProducts" href="products.html">
+          <span>See More</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </div>
     </div>
-    <div class="shop-grid" id="shopGrid"></div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= SECTION 4: BEAUTY & ACCESSORIES ================= -->
-<section class="sec ice" id="beauty" data-stagger-group>
-  <div class="wrap">
-    <div class="lookbook-head d">
-      <div>
-        <div class="kicker reveal">04 &middot; Beauty &amp; Objects</div>
-        <h2 class="sec-title reveal">Skin Veil &amp; Architectural Leather</h2>
+  <section class="sec size-section" id="shopBySizes" data-stagger-group aria-labelledby="shopBySizesTitle">
+    <div class="wrap">
+      <div class="col-head size-head">
+        <h2 class="sec-title reveal" id="shopBySizesTitle">SHOP BY SIZES</h2>
       </div>
-      <!-- <p class="sec-lead reveal" style="margin-top:0">Small-batch botanical formulations and sculpted calfskin objects created alongside the runway wardrobe.</p> -->
-    </div>
-    <div class="duo-grid" id="accessories">
-      <article class="duo-card reveal reveal-media">
-        <div class="duo-media">
-          <img src="/src/assets/images/beauty_flacon_studio_1795441930832.jpg" alt="Maison Solen frosted glass serum flacon and ceramic hydrating mask on slate stone" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        </div>
-        <div class="duo-body">
-          <div>
-            <div class="kicker">Maison Solen Beauty</div>
-            <h3 class="duo-title">Lumina Veil Serum &amp; Mask</h3>
-            <p class="duo-desc">Cold-pressed camellia, white iris extract, and mineral dew encased in hand-frosted glass and matte stoneware. Designed for calm, luminous skin prep backstage.</p>
-          </div>
-          <div class="duo-foot">
-            <span class="duo-price">$165</span>
-            <button type="button" class="ink-btn extra-add" data-name="Lumina Veil Serum Set" data-price="$165" data-img="/src/assets/images/beauty_flacon_studio_1795441930832.jpg">Add to Bag</button>
-          </div>
-        </div>
-      </article>
-      <article class="duo-card reveal reveal-media">
-        <div class="duo-media">
-          <img src="/src/assets/images/accessories_leather_studio_1795441930843.jpg" alt="Ivory structured calfskin top-handle bag and sculpted brushed brass waist belt" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        </div>
-        <div class="duo-body">
-          <div>
-            <div class="kicker">Maison Solen Accessories</div>
-            <h3 class="duo-title">Solen Top-Handle &amp; Sculpted Brass</h3>
-            <p class="duo-desc">Full-grain ivory box calfskin paired with hand-cast brushed brass hardware. Structured silhouettes proportioned to anchor fluid silk and pleated tailoring.</p>
-          </div>
-          <div class="duo-foot">
-            <span class="duo-price">$980</span>
-            <button type="button" class="ink-btn extra-add" data-name="Solen Top Handle Calfskin" data-price="$980" data-img="/src/assets/images/accessories_leather_studio_1795441930843.jpg">Add to Bag</button>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SECTION 5: PRIVATE SALONS & DISPATCH ================= -->
-<section class="sec tint" id="salons" data-stagger-group>
-  <div class="wrap">
-    <div class="salon-hero reveal reveal-media">
-      <img src="/src/assets/images/salon_private_viewing_1795442773234.jpg" alt="Maison Solen private couture fitting salon bathed in natural morning light" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-      <div class="salon-hero-scrim">
-        <div>
-          <div class="kicker">05 &middot; Private Salons</div>
-          <h2 class="salon-hero-title">By Private Appointment</h2>
-        </div>
-        <p class="salon-hero-sub">One-to-one archive viewings and made-to-measure fittings with our atelier directors in Paris, Milan, and Tokyo.</p>
+      <div class="size-grid" aria-label="Available clothing sizes">
+        <figure class="size-card reveal-media reveal">
+          <img src="/size_XS.png" alt="Extra small size" loading="lazy" decoding="async">
+        </figure>
+        <figure class="size-card reveal-media reveal">
+          <img src="/size_S.png" alt="Small size" loading="lazy" decoding="async">
+        </figure>
+        <figure class="size-card reveal-media reveal">
+          <img src="/size_M.png" alt="Medium size" loading="lazy" decoding="async">
+        </figure>
+        <figure class="size-card reveal-media reveal">
+          <img src="/size_L.png" alt="Large size" loading="lazy" decoding="async">
+        </figure>
+        <figure class="size-card reveal-media reveal">
+          <img src="/size_XL.png" alt="Extra large size" loading="lazy" decoding="async">
+        </figure>
+        <figure class="size-card reveal-media reveal">
+          <img src="/size_XXL.png" alt="Double extra large size" loading="lazy" decoding="async">
+        </figure>
       </div>
     </div>
-    <div class="salon-panel">
-      <div class="salon-info reveal">
-        <div>
-          <div class="city-tabs" role="tablist" aria-label="Salon locations">
-            <button type="button" class="city-tab" role="tab" aria-selected="true" data-city="paris">Paris</button>
-            <button type="button" class="city-tab" role="tab" aria-selected="false" data-city="milan">Milan</button>
-            <button type="button" class="city-tab" role="tab" aria-selected="false" data-city="tokyo">Tokyo</button>
-          </div>
-          <div class="city-detail" id="cityDetail">
-            <div>
-              <div class="cd-lbl">Address</div>
-              <div class="cd-val">24 Rue Saint-Honor&eacute;<br>75001 Paris</div>
-            </div>
-            <div>
-              <div class="cd-lbl">Private Hours</div>
-              <div class="cd-val">Tue &ndash; Sat<br>10:00 &ndash; 19:00 CET</div>
-            </div>
-            <div>
-              <div class="cd-lbl">Services</div>
-              <div class="cd-val">Couture Fittings<br>SS27 Capsule Archive</div>
-            </div>
-          </div>
-        </div>
-        <p class="city-note" id="cityNote">Situated inside an 18th-century limestone courtyard off Place Vendome, the Paris flagship houses the complete Éclat 2027 runway line and bridal drapery studio.</p>
-      </div>
-      <div class="rsvp-box reveal">
-        <div>
-          <div class="kicker">Salon Dispatch &amp; Concierge</div>
-          <h3>Request Private Viewing</h3>
-          <p>Receive seasonal lookbook notes, private trunk show invitations, and direct salon appointment confirmation.</p>
-          <div class="rsvp-city-pill" id="rsvpCityLabel">Selected Salon &middot; Paris Flagship</div>
-        </div>
-        <div>
-          <form class="rsvp-form" id="rsvpForm">
-            <input class="rsvp-input" type="email" id="rsvpEmail" required placeholder="your@email.com" aria-label="Email address">
-            <button type="submit" class="ink-btn">Request</button>
-          </form>
-          <div class="rsvp-msg" id="rsvpMsg" aria-live="polite"></div>
-        </div>
-      </div>
-    </div>
-  </div>
+  </section>
 </section>
 
 <!-- ================= FOOTER ================= -->
 <footer data-stagger-group>
   <div class="wrap">
-    <div class="ft-visuals">
-      <div class="ft-card reveal reveal-media">
-        <img src="/src/assets/images/footer_salon_paris_1795442607754.jpg" alt="Maison Solen Paris flagship salon with limestone arches and draped silk gown" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        <div class="ft-scrim">
-          <div class="ft-card-kicker">Paris Flagship &middot; 24 Rue Saint-Honor&eacute;</div>
-          <div class="ft-card-title">The Nocturne Salon</div>
-          <a class="ft-card-link" href="#salons">Book Private Fitting</a>
-        </div>
-      </div>
-      <div class="ft-card reveal reveal-media">
-        <img src="/src/assets/images/footer_silk_drape_1795442607238.jpg" alt="Hand-pleated ivory silk organza resting on dark slate in the Maison Solen atelier" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        <div class="ft-scrim">
-          <div class="ft-card-kicker">Material Study &middot; Como Organza</div>
-          <div class="ft-card-title">Hand-Pleated Craft</div>
-          <a class="ft-card-link" href="#the-maison">Explore The Maison</a>
-        </div>
-      </div>
-    </div>
-
     <div class="ft-main">
       <div class="ft-manifesto reveal">
         <p class="ft-statement">A study in softness and strength, designed in Paris and Milan for a composed wardrobe.</p>
@@ -739,7 +802,7 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
           <h4>01 / Navigation</h4>
           <ul>
             <li><a href="#runway">Runway</a></li>
-            <li><a href="#the-maison">The Maison</a></li>
+            <li><a href="#price-edit">Best Price Offers</a></li>
             <li><a href="#lookbook">Lookbook</a></li>
             <li><a href="#collections">Shop</a></li>
           </ul>
@@ -749,8 +812,6 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
           <ul>
             <li><a href="#collections" data-filter="all">Collections</a></li>
             <li><a href="#collections" data-filter="clothing">Clothing</a></li>
-            <li><a href="#beauty">Beauty</a></li>
-            <li><a href="#accessories">Accessories</a></li>
           </ul>
         </div>
         <div class="ft-col reveal">
@@ -759,28 +820,18 @@ footer{background:var(--ink);color:#f1f5fa;padding:clamp(56px,6.5vw,92px) clamp(
             <li><button type="button" id="ftBag">Shopping Bag</button></li>
             <li><button type="button" id="ftSaved">Saved Pieces</button></li>
             <li><button type="button" id="ftSearch">Search Archive</button></li>
-            <li><a href="#salons">Private Salons</a></li>
-          </ul>
-        </div>
-        <div class="ft-col reveal">
-          <h4>04 / Ateliers</h4>
-          <ul>
-            <li><a href="#our-world">Our World</a></li>
-            <li><a href="#salons" data-city-jump="paris">Paris Salon</a></li>
-            <li><a href="#salons" data-city-jump="milan">Milan Studio</a></li>
-            <li><a href="#salons" data-city-jump="tokyo">Tokyo Aoyama</a></li>
           </ul>
         </div>
       </div>
     </div>
 
     <div class="ft-monument reveal">
-      <div class="ft-wordmark">Logo</div>
+      <div class="ft-wordmark">Label PJ Mittal</div>
       <a class="ft-top-btn" href="#runway">Back to Runway &uarr;</a>
     </div>
     <div class="ft-bottom reveal">
-      <span>&copy; 2027 Maison Solen</span>
-      <span>Éclat 2027 &middot; Paris &middot; Milan &middot; Tokyo</span>
+      <span>&copy; 2027 Label PJ Mittal</span>
+      <span>Label PJ Mittal &middot; Paris &middot; Milan &middot; Tokyo</span>
     </div>
   </div>
 </footer>
@@ -1083,7 +1134,6 @@ function addItemToCart(key,name,priceStr,itemIdx=null,img=null,source=null){
 function updateCartCounts(){
   let totalQty=0;
   cartItems.forEach(it=>totalQty+=it.qty);
-  $('cart').textContent=totalQty;
   $('drawerCount').textContent=totalQty;
   $('cartBadge').textContent=totalQty;
   $('cartBadge').hidden=totalQty===0;
@@ -1102,62 +1152,44 @@ rail.addEventListener('click',e=>{
   }
 });
 
-/* ================= SECTION 1: MAISON CHAPTERS ================= */
-const CHAPTERS=[
-  {title:'Draped on the Form',body:'Every garment begins in natural morning light on linen forms. Patterns are sculpted without rigid interlining so featherlight silk and brushed double-face wool hold structure through seam tension alone.'},
-  {title:'Weightless Textiles',body:'We weave exclusively with Como silk organza, unbleached mulberry crepe, and dry-hand virgin wool. Each bolt is washed in cool mineral water before cutting to create soft architectural drape.'},
-  {title:'Measured Longevity',body:'Our collections are produced in numbered seasonal runs without excess inventory. Every piece includes lifetime seam care and complimentary restyling at our Paris, Milan, and Tokyo salons.'}
-];
-document.querySelectorAll('.chapter-btn').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-    document.querySelectorAll('.chapter-btn').forEach(b=>b.setAttribute('aria-selected','false'));
-    btn.setAttribute('aria-selected','true');
-    const ch=CHAPTERS[Number(btn.dataset.ch)];
-    $('chapterPanel').innerHTML=`<h3>${ch.title}</h3><p>${ch.body}</p>`;
-  });
-});
-
-/* ================= SECTION 2: LOOKBOOK SIX SILHOUETTES ================= */
-const silGrid=$('silhouettesGrid');
-LOOK_IMGS.forEach((src,i)=>{
-  const btn=document.createElement('button');
-  btn.type='button';
-  btn.className='sil-card reveal';
-  btn.style.setProperty('--stagger',`${i*65}ms`);
-  btn.innerHTML=`<div class="sil-svg"></div><div class="sil-num">Look ${FIRST+i}</div><div class="sil-name">${LOOK_NAMES[i]}</div>`;
-  btn.querySelector('.sil-svg').append(pic(src,LOOK_NAMES[i]));
-  btn.addEventListener('click',()=>{
-    const curMod=wrap(Math.round(target),N);
-    let diff=i-curMod;
-    if(diff>N/2)diff-=N;
-    if(diff<-N/2)diff+=N;
-    target=Math.round(target)+diff;
-    $('runway').scrollIntoView({behavior:calm?'auto':'smooth'});
-  });
-  silGrid.append(btn);
-});
-
 /* ================= SECTION 3: COLLECTIONS GRID ================= */
 const shopGrid=$('shopGrid');
+document.querySelectorAll('.filter-btn').forEach(button=>{
+  const cat=button.dataset.cat;
+  const count=cat==='all'
+    ?ITEMS.length
+    :cat.startsWith('look-')
+      ?ITEMS.filter(item=>item[7]===FIRST+Number(cat.slice(5))).length
+      :ITEMS.filter(item=>item[6]===cat).length;
+  button.querySelector('.filter-count').textContent=`(${count})`;
+});
 function renderShopGrid(animateNow=false){
   shopGrid.innerHTML='';
-  const list=ITEMS.map((item,idx)=>({item,idx})).filter(({item})=>activeFilter==='all'||item[6]===activeFilter);
-  list.forEach(({item:[a,b,c,d,name,price,cat,lookNo],idx},pos)=>{
+  const filtered=ITEMS.map((item,idx)=>({item,idx})).filter(({item})=>{
+    if(activeFilter==='all')return true;
+    if(activeFilter.startsWith('look-'))return item[7]===FIRST+Number(activeFilter.slice(5));
+    return item[6]===activeFilter;
+  });
+  let list=filtered.slice(0,8);
+  if(activeFilter==='all'&&filtered.length>0){
+    while(list.length<8)list.push(filtered[list.length%filtered.length]);
+  }
+  list.forEach(({item,idx},pos)=>{
+    const [image,,,,name,price]=item;
     const card=document.createElement('article');
     card.className='shop-card reveal'+(pos%2?' tint':'');
-    card.style.setProperty('--stagger',`${(pos%3)*75+Math.floor(pos/3)*45}ms`);
+    card.style.setProperty('--stagger',`${(pos%4)*65+Math.floor(pos/4)*45}ms`);
     card.innerHTML=`
       <button type="button" class="fav" aria-pressed="${savedSet.has(idx)?'true':'false'}" aria-label="Save ${name}" data-idx="${idx}">
         <svg viewBox="0 0 24 24"><path d="M12 20S3.5 15 3.5 9A4.6 4.6 0 0 1 12 6.6 4.600 4.600 0 0 1 20.500 9C20.500 15 12 20 12 20Z"/></svg>
       </button>
-      <div class="shop-card-top">Look ${lookNo} &middot; ${cat}</div>
       <div class="shop-shot"></div>
       <div class="shop-meta">
         <h3>${name}</h3>
         <span>${price}</span>
         <button type="button" class="shop-add" aria-label="Add ${name} to bag" data-idx="${idx}"></button>
       </div>`;
-    card.querySelector('.shop-shot').append(pic(a,name));
+    card.querySelector('.shop-shot').append(pic(image,name));
     shopGrid.append(card);
   });
   if(animateNow)observeReveals(shopGrid);
@@ -1179,6 +1211,7 @@ shopGrid.addEventListener('click',e=>{
 function setFilter(cat){
   activeFilter=cat;
   document.querySelectorAll('.filter-btn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===cat?'true':'false'));
+  $('seeMoreProducts').href=`products.html${cat==='all'?'':`?filter=${encodeURIComponent(cat)}`}`;
   renderShopGrid(true);
 }
 document.querySelectorAll('.filter-btn').forEach(btn=>{
@@ -1198,53 +1231,6 @@ document.querySelectorAll('.extra-add').forEach(btn=>{
 });
 
 /* ================= SECTION 5: SALON CITIES & RSVP ================= */
-const SALONS={
-  paris:{
-    label:'Paris Flagship',
-    addr:'24 Rue Saint-Honor&eacute;<br>75001 Paris',
-    hours:'Tue &ndash; Sat<br>10:00 &ndash; 19:00 CET',
-    srv:'Couture Fittings<br>SS27 Capsule Archive',
-    note:'Situated inside an 18th-century limestone courtyard off Place Vendome, the Paris flagship houses the complete Éclat 2027 runway line and bridal drapery studio.'
-  },
-  milan:{
-    label:'Milan Studio',
-    addr:'Via Brera 18<br>20121 Milano',
-    hours:'Tue &ndash; Sat<br>10:30 &ndash; 19:30 CET',
-    srv:'Tailoring Consultations<br>Textile &amp; Leather Care',
-    note:'Set within a quiet Brera palazzo, our Milan atelier focuses on sculptural wool outerwear, Como silk pleating, and bespoke calfskin accessories.'
-  },
-  tokyo:{
-    label:'Tokyo Aoyama',
-    addr:'5-7-21 Minami-Aoyama<br>Minato-ku, Tokyo',
-    hours:'Wed &ndash; Sun<br>11:00 &ndash; 20:00 JST',
-    srv:'Private Viewings<br>Seasonal Trunk Shows',
-    note:'Designed with cedar latticework and cool limestone floors, our Aoyama sanctuary offers serene private appointments and archival lookbook previews.'
-  }
-};
-let activeCity='paris';
-function selectCity(key){
-  if(!SALONS[key])return;
-  activeCity=key;
-  const s=SALONS[key];
-  document.querySelectorAll('.city-tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.city===key?'true':'false'));
-  $('cityDetail').innerHTML=`
-    <div><div class="cd-lbl">Address</div><div class="cd-val">${s.addr}</div></div>
-    <div><div class="cd-lbl">Private Hours</div><div class="cd-val">${s.hours}</div></div>
-    <div><div class="cd-lbl">Services</div><div class="cd-val">${s.srv}</div></div>`;
-  $('cityNote').textContent=s.note;
-  $('rsvpCityLabel').textContent=`Selected Salon \u00b7 ${s.label}`;
-}
-document.querySelectorAll('.city-tab').forEach(btn=>btn.addEventListener('click',()=>selectCity(btn.dataset.city)));
-document.querySelectorAll('a[data-city-jump]').forEach(link=>link.addEventListener('click',()=>selectCity(link.dataset.cityJump)));
-
-$('rsvpForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  const val=$('rsvpEmail').value.trim();
-  if(!val)return;
-  $('rsvpMsg').textContent=`Private viewing request logged for ${val} (${SALONS[activeCity].label}).`;
-  $('rsvpEmail').value='';
-});
-
 /* ================= DRAWER (BAG & SAVED) ================= */
 function openDrawer(mode='bag'){
   drawerMode=mode;
@@ -1352,7 +1338,7 @@ function openModal(type){
       const term=q.trim().toLowerCase();
       const matches=ITEMS.map((it,idx)=>({it,idx})).filter(({it})=>!term||it[4].toLowerCase().includes(term)||it[6].toLowerCase().includes(term));
       const box=$('searchRes');box.innerHTML='';
-      if(!matches.length){box.innerHTML='<p style="color:var(--mid);font-size:14px;padding:12px 0">No matching pieces in Éclat 2027.</p>';return}
+      if(!matches.length){box.innerHTML='<p style="color:var(--mid);font-size:14px;padding:12px 0">No matching pieces in Label PJ Mittal.</p>';return}
       matches.slice(0,6).forEach(({it,idx})=>{
         const row=document.createElement('div');row.className='sr-row';
         row.innerHTML=`<div><div class="bag-name">${it[4]}</div><div class="bag-price">Look ${it[7]} &middot; ${it[5]}</div></div><button type="button" class="ink-btn" style="padding:8px 14px" data-idx="${idx}">Add</button>`;
@@ -1366,7 +1352,7 @@ function openModal(type){
   }else{
     $('modalTitle').textContent='Private Client Access';
     mc.innerHTML=`
-      <p style="font-size:14px;line-height:1.65;color:var(--mid);margin-bottom:20px">Sign in with your Maison Solen client email to access private lookbook archives and salon appointments.</p>
+      <p style="font-size:14px;line-height:1.65;color:var(--mid);margin-bottom:20px">Sign in with your Label PJ Mittal client email to access private lookbook archives and salon appointments.</p>
       <form id="loginForm">
         <input class="search-input" type="email" required placeholder="client@domain.com" aria-label="Client email">
         <button type="submit" class="ink-btn" style="width:100%">Continue</button>
@@ -1390,7 +1376,6 @@ $('backdrop').addEventListener('click',closeAllOverlays);
 $('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeAllOverlays()});
 
 $('btnBag').addEventListener('click',()=>openDrawer('bag'));
-$('btnCartText').addEventListener('click',()=>openDrawer('bag'));
 $('btnSaved').addEventListener('click',()=>openDrawer('saved'));
 $('btnSearch').addEventListener('click',()=>openModal('search'));
 $('btnLogin').addEventListener('click',()=>openModal('login'));
@@ -1398,14 +1383,82 @@ $('ftBag').addEventListener('click',()=>openDrawer('bag'));
 $('ftSaved').addEventListener('click',()=>openDrawer('saved'));
 $('ftSearch').addEventListener('click',()=>openModal('search'));
 
-/* ================= NAV ACTIVE STATE & SCROLL REVEAL ================= */
-const navLinks=document.querySelectorAll('.tabs a');
-navLinks.forEach(a=>{
-  a.addEventListener('click',()=>{
-    navLinks.forEach(x=>x.classList.remove('on'));
-    a.classList.add('on');
+/* ================= RESPONSIVE MEGA NAV & SCROLL REVEAL ================= */
+const mainNav=$('mainNav'),menuToggle=$('menuToggle');
+const menuItems=[...mainNav.querySelectorAll('[data-menu-item]')];
+const desktopNav=matchMedia('(min-width:1101px)');
+let navCloseTimer;
+function cancelNavClose(){
+  window.clearTimeout(navCloseTimer);
+}
+function scheduleNavClose(item){
+  cancelNavClose();
+  navCloseTimer=window.setTimeout(()=>{
+    if(desktopNav.matches&&!item.matches(':hover'))setMenuItem(item,false);
+  },250);
+}
+function setMenuItem(item,open){
+  item.classList.toggle('is-open',open);
+  const trigger=item.querySelector('.nav-trigger');
+  trigger.setAttribute('aria-expanded',String(open));
+  item.querySelector('.mega-menu').setAttribute('aria-hidden',String(!open));
+}
+function closeNavigation(){
+  cancelNavClose();
+  menuItems.forEach(item=>setMenuItem(item,false));
+  mainNav.classList.remove('mobile-open');
+  menuToggle.setAttribute('aria-expanded','false');
+  menuToggle.setAttribute('aria-label','Open menu');
+}
+function openMenuItem(item){
+  cancelNavClose();
+  menuItems.forEach(other=>setMenuItem(other,other===item));
+}
+menuToggle.addEventListener('click',()=>{
+  const open=menuToggle.getAttribute('aria-expanded')!=='true';
+  if(open){
+    mainNav.classList.add('mobile-open');
+    menuToggle.setAttribute('aria-expanded','true');
+    menuToggle.setAttribute('aria-label','Close menu');
+  }else closeNavigation();
+});
+menuItems.forEach(item=>{
+  const trigger=item.querySelector('.nav-trigger');
+  trigger.addEventListener('click',()=>{
+    if(desktopNav.matches)openMenuItem(item);
+    else openMenuItem(item.classList.contains('is-open')?null:item);
+  });
+  item.addEventListener('mouseenter',()=>{
+    if(desktopNav.matches)openMenuItem(item);
+  });
+  item.addEventListener('mouseleave',()=>{
+    if(desktopNav.matches)scheduleNavClose(item);
+  });
+  item.querySelector('.mega-menu').addEventListener('mouseenter',cancelNavClose);
+  item.querySelector('.mega-menu').addEventListener('mouseleave',()=>{
+    if(desktopNav.matches)scheduleNavClose(item);
+  });
+  item.addEventListener('focusin',()=>{
+    if(desktopNav.matches)openMenuItem(item);
+  });
+  item.addEventListener('focusout',event=>{
+    if(!item.contains(event.relatedTarget)&&desktopNav.matches)scheduleNavClose(item);
   });
 });
+mainNav.addEventListener('click',event=>{
+  if(event.target.closest('a'))closeNavigation();
+});
+document.addEventListener('click',event=>{
+  if(!mainNav.contains(event.target)&&!menuToggle.contains(event.target))closeNavigation();
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&(mainNav.classList.contains('mobile-open')||menuItems.some(item=>item.classList.contains('is-open')))){
+    const activeItem=document.activeElement.closest?.('[data-menu-item]');
+    closeNavigation();
+    (activeItem?.querySelector('.nav-trigger')||menuToggle).focus();
+  }
+});
+desktopNav.addEventListener('change',closeNavigation);
 
 /* ================= STAGGERED REVEAL INTERSECTION OBSERVER ================= */
 document.querySelectorAll('[data-stagger-group]').forEach(group=>{
@@ -1440,102 +1493,6 @@ function observeReveals(root=document){
 }
 observeReveals();
 
-/* ================= GSAP SCROLL-SCRUBBED BACKGROUND VIDEO & SYNCED TITLES ================= */
-const lbVideo=$('lookbookVideo');
-const cinemaTrack=$('lookbookCinema');
-const videoToggle=$('videoToggle');
-const cinemaCounter=$('cinemaCounter');
-const stageEls=[...document.querySelectorAll('#cinemaStages .cinema-stage')];
-const chapSegs=[...document.querySelectorAll('#cinemaChapters .chap-seg')];
-let autoPlayMode=false;
-let scrollTarget=0;
-let scrollCurrent=0;
-let lastStage=-1;
-let scrubRaf=null;
-
-function updateCinemaUI(progress){
-  const p=Math.max(0,Math.min(.9999,progress));
-  const idx=Math.min(4,Math.floor(p*5));
-  if(idx!==lastStage){
-    lastStage=idx;
-    if(cinemaCounter)cinemaCounter.innerHTML=`0${idx+1}<span>/ 05</span>`;
-    stageEls.forEach((el,i)=>{
-      el.classList.toggle('is-active',i===idx);
-      el.classList.toggle('is-past',i<idx);
-    });
-  }
-  chapSegs.forEach((seg,i)=>{
-    seg.classList.toggle('is-active',i===idx);
-    seg.classList.toggle('is-done',i<idx);
-    const bar=seg.querySelector('b');
-    if(bar){
-      const local=Math.max(0,Math.min(1,(p*5)-i));
-      bar.style.width=`${local*100}%`;
-    }
-  });
-}
-
-function tickScrub(){
-  if(!lbVideo||autoPlayMode){scrubRaf=null;return}
-  scrollCurrent+=(scrollTarget-scrollCurrent)*.14;
-  if(lbVideo.readyState>=1&&lbVideo.duration){
-    const targetTime=scrollCurrent*(lbVideo.duration-.04);
-    if(!lbVideo.seeking&&Math.abs(lbVideo.currentTime-targetTime)>.015){
-      lbVideo.currentTime=targetTime;
-    }
-  }
-  updateCinemaUI(scrollCurrent);
-  if(Math.abs(scrollTarget-scrollCurrent)>.0008){
-    scrubRaf=requestAnimationFrame(tickScrub);
-  }else{
-    scrubRaf=null;
-  }
-}
-
-function setAutoMode(on){
-  autoPlayMode=on;
-  if(!lbVideo)return;
-  if(on){
-    if(scrubRaf){cancelAnimationFrame(scrubRaf);scrubRaf=null}
-    lbVideo.play().catch(()=>{});
-    if(videoToggle)videoToggle.textContent='Scroll Sync';
-  }else{
-    lbVideo.pause();
-    if(videoToggle)videoToggle.textContent='Auto Play';
-    syncCinemaToScroll();
-    if(!scrubRaf)scrubRaf=requestAnimationFrame(tickScrub);
-  }
-}
-
-if(videoToggle&&lbVideo){
-  videoToggle.addEventListener('click',()=>setAutoMode(!autoPlayMode));
-  lbVideo.addEventListener('timeupdate',()=>{
-    if(autoPlayMode&&lbVideo.duration){
-      updateCinemaUI(lbVideo.currentTime/lbVideo.duration);
-    }
-  });
-  lbVideo.addEventListener('loadedmetadata',()=>{
-    lbVideo.pause();
-    updateCinemaUI(scrollCurrent);
-  });
-}
-
-chapSegs.forEach(seg=>{
-  seg.addEventListener('click',()=>{
-    const pct=parseFloat(seg.dataset.jump||'0');
-    if(autoPlayMode&&lbVideo&&lbVideo.duration){
-      lbVideo.currentTime=pct*lbVideo.duration;
-      return;
-    }
-    if(cinemaTrack){
-      const rect=cinemaTrack.getBoundingClientRect();
-      const top=window.scrollY+rect.top;
-      const dist=Math.max(1,cinemaTrack.offsetHeight-window.innerHeight);
-      window.scrollTo({top:top+pct*dist,behavior:'smooth'});
-    }
-  });
-});
-
 if(window.gsap&&window.ScrollTrigger&&!calm){
   gsap.registerPlugin(ScrollTrigger);
 
@@ -1565,54 +1522,7 @@ if(window.gsap&&window.ScrollTrigger&&!calm){
       offerResizeTimer=setTimeout(animateOffer,120);
     },{passive:true});
   }
-
-  // Pre-arrival GSAP aperture unfold before the background video pins to fullscreen
-  gsap.fromTo('#campaignPlate',
-    {clipPath:'inset(10% 8% 10% 8%)',scale:1.06},
-    {
-      clipPath:'inset(0% 0% 0% 0%)',
-      scale:1,
-      ease:'none',
-      scrollTrigger:{
-        trigger:'#lookbookCinema',
-        start:'top 96%',
-        end:'top top',
-        scrub:true
-      }
-    }
-  );
-
 }
-
-function syncCinemaToScroll(){
-  if(!cinemaTrack||autoPlayMode)return;
-  const total=Math.max(1,cinemaTrack.offsetHeight-window.innerHeight);
-  scrollTarget=Math.max(0,Math.min(1,-cinemaTrack.getBoundingClientRect().top/total));
-  if(!scrubRaf)scrubRaf=requestAnimationFrame(tickScrub);
-}
-window.addEventListener('scroll',syncCinemaToScroll,{passive:true});
-window.addEventListener('resize',syncCinemaToScroll,{passive:true});
-syncCinemaToScroll();
-updateCinemaUI(0);
-
-/* Lazy-preload the Lookbook video only as the user approaches #lookbook */
-let videoPreloaded=false;
-function ensureLookbookVideo(){
-  if(!lbVideo||videoPreloaded)return;
-  videoPreloaded=true;
-  lbVideo.preload='auto';
-  lbVideo.load();
-}
-if('IntersectionObserver' in window&&cinemaTrack){
-  const vpo=new IntersectionObserver(entries=>{
-    if(entries.some(e=>e.isIntersecting)){
-      ensureLookbookVideo();
-      vpo.disconnect();
-    }
-  },{rootMargin:'1200px 0px'});
-  vpo.observe(cinemaTrack);
-}
-document.querySelectorAll('a[href="#lookbook"]').forEach(a=>a.addEventListener('click',ensureLookbookVideo));
 
 /* ================= BOOTSTRAP (NON-BLOCKING FIRST PAINT) ================= */
 function loop(t){frame(t);requestAnimationFrame(loop)}

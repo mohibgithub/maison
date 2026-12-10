@@ -33,6 +33,14 @@ export default defineConfig(() => {
         '@': path.resolve(__dirname, '.'),
       },
     },
+    build: {
+      rollupOptions: {
+        input: {
+          main: path.resolve(__dirname, 'index.html'),
+          products: path.resolve(__dirname, 'products.html'),
+        },
+      },
+    },
     server: {
       // HMR can be disabled with DISABLE_HMR in constrained environments.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.

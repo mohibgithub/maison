@@ -1,12 +1,12 @@
-# Maison
+# Label PJ Mittal
 
-Maison is an editorial fashion storefront concept for a luxury label. The experience puts a runway and seasonal lookbook first, with collection browsing and shopping interactions alongside the brand story.
+Label PJ Mittal is an editorial fashion storefront concept for a luxury label. The experience puts a runway and seasonal lookbook first, with collection browsing and shopping interactions alongside the brand story.
 
 ## Project Status
 
 This repository currently contains the custom storefront prototype. It is **not connected to a Shopify store yet**: product data and prices are local demo content, the bag and saved items live only in browser memory, and the checkout button displays a private-order message instead of creating a Shopify checkout.
 
-The intended direction is a **headless Shopify storefront**. The custom Maison experience remains the customer-facing website; Shopify becomes the commerce backend for products, variants, inventory, carts, checkout, and (when configured) customer accounts. This is not a Shopify theme at this stage.
+The intended direction is a **headless Shopify storefront**. The custom Label PJ Mittal experience remains the customer-facing website; Shopify becomes the commerce backend for products, variants, inventory, carts, checkout, and (when configured) customer accounts. This is not a Shopify theme at this stage.
 
 ## Storefront Features
 
