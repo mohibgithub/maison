@@ -38,6 +38,7 @@ export default defineConfig(() => {
         input: {
           main: path.resolve(__dirname, 'index.html'),
           products: path.resolve(__dirname, 'products.html'),
+          product: path.resolve(__dirname, 'product.html'),
         },
       },
     },

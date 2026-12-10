@@ -1,1 +1,46 @@
 @import "tailwindcss";
+
+:root {
+  --color-background: #ffffff;
+  --color-foreground: #16191f;
+  --color-muted-foreground: #737b86;
+  --ink: #16191f;
+  --mid: #737b86;
+  --dim: #a4adb8;
+  --line: #e6ebf0;
+  --ice: #f2ece7;
+  --rail: #f8f4f1;
+  --rose: #d8a7a0;
+  --rose-deep: #b98179;
+  --display: 'Clash Display', sans-serif;
+  --mono-wide: Michroma, sans-serif;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: #ffffff;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100%;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  a,
+  button,
+  [role="button"],
+  [role="tab"] {
+    cursor: pointer;
+  }
+}
